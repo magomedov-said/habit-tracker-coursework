@@ -2,6 +2,7 @@
 /.maven-repository/
 /data/
 /verification/runs/
+/docs/
 /.idea/
 *.iml
 .DS_Store
