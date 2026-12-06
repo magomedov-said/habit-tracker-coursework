@@ -1,0 +1,7 @@
+/target/
+/.maven-repository/
+/data/
+/verification/runs/
+/.idea/
+*.iml
+.DS_Store
